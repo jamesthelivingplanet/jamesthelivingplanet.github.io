@@ -10,7 +10,7 @@ const t = useTranslations('es');
     <h2 class="section-label">
       <span class="glyph-arrow">▸</span>
       <span>{t('projects.label')}</span>
-      <span class="count">[01]</span>
+      <span class="count">[02]</span>
     </h2>
 
     <article class="project-card">
@@ -42,6 +42,55 @@ const t = useTranslations('es');
         <span class="project-stack">Python · TypeScript · SQLite · CLI</span>
         <a class="project-link" href="https://github.com/jamesthelivingplanet/floo" target="_blank" rel="noopener">
           → github.com/jamesthelivingplanet/floo
+        </a>
+      </footer>
+    </article>
+
+    <article class="project-card">
+      <header class="project-head">
+        <h3 class="project-name">Slipstream</h3>
+        <span class="project-status">[proyecto de prueba]</span>
+      </header>
+      <p class="project-tagline">Un proyecto de prueba para crear un harness multi-agente para Claude Code, Codex, OpenCode y Pi.</p>
+
+      <div class="project-body">
+        <p>
+          Slipstream fue un proyecto de prueba. Lo construí para tratar de
+          crear un harness multi-agente que pudiera correr Claude Code, Codex,
+          OpenCode y Pi.
+        </p>
+        <p>
+          Quería poder crear otros tipos de agentes, ya que en ese momento tenía
+          un montón de suscripciones para diferentes tipos de agentes, y ninguna
+          herramienta funcionaba exactamente como yo quería.
+        </p>
+        <p>
+          Pude crear un harness de agentes que, cuando se cerraba, seguía
+          teniendo mis agentes corriendo en segundo plano. La skill fue el cómo.
+          Si tenías una instancia de Claude Code, podías correr agentes de todos
+          los demás tipos. Y pude manejarlos desde mi teléfono. Esto fue antes de
+          que la app de Claude en el teléfono tuviera todas las funciones que yo
+          quería para manejarlos.
+        </p>
+        <p>
+          Tuve muchos problemas tratando de que todos los harnesses funcionaran
+          juntos. Algunos de los problemas que encontré fueron que me seguía
+          enfocando demasiado en lanzar una red amplia para soportar todos, en
+          lugar de tratar de soportar una por completo.
+        </p>
+        <p>
+          Ahora uso principalmente Claude Code, y de vez en cuando trato de
+          jugar con otros harnesses. La experiencia fue muy exitosa, porque
+          construí un producto que se sintió bien para mí. Creo que ahora todos
+          los demás productos han mejorado tanto que opacan lo que traté de
+          construir.
+        </p>
+      </div>
+
+      <footer class="project-foot">
+        <span class="project-stack">TypeScript · Electron · Svelte · SQLite</span>
+        <a class="project-link" href="https://github.com/jamesthelivingplanet/slipstream" target="_blank" rel="noopener">
+          → github.com/jamesthelivingplanet/slipstream
         </a>
       </footer>
     </article>
