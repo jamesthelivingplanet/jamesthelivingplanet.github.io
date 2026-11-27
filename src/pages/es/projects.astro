@@ -10,7 +10,7 @@ const t = useTranslations('es');
     <h2 class="section-label">
       <span class="glyph-arrow">▸</span>
       <span>{t('projects.label')}</span>
-      <span class="count">[04]</span>
+      <span class="count">[05]</span>
     </h2>
 
     <article class="project-card">
@@ -62,7 +62,40 @@ const t = useTranslations('es');
       </footer>
     </article>
 
-    <article class="project-card">
+        <article class="project-card">
+      <header class="project-head">
+        <h3 class="project-name">Dead Sea Scrolls</h3>
+        <span class="project-status">[en progreso]</span>
+      </header>
+      <p class="project-tagline">Una app autoalojada para mis listas, diseñada a partir del framework de markdown de Google.</p>
+
+      <div class="project-body">
+        <p>
+          Llevo muchas listas. Películas, series, libros, juegos. Dead Sea
+          Scrolls las guarda, autoalojado en un servidor en mi casa.
+        </p>
+        <p>
+          Está diseñado a partir de OKF, el framework de Google para manejar
+          conocimiento en markdown. Cada título es un archivo markdown, un
+          archivo por título, con frontmatter para el estado y los detalles. Un
+          backend es dueño de los archivos y un servidor MCP va encima, para que
+          mi agente pueda listar, buscar, agregar y mover títulos por mí. Cada
+          escritura es un commit de git.
+        </p>
+        <p>
+          El frontend no está construido. Lo uso a través de mi agente. Hace el
+          trabajo.
+        </p>
+      </div>
+
+      <footer class="project-foot">
+        <span class="project-stack">TypeScript · Node.js · MCP · Markdown · Git</span>
+        <a class="project-link" href="https://github.com/jamesthelivingplanet/dead-sea-scrolls" target="_blank" rel="noopener">
+          → github.com/jamesthelivingplanet/dead-sea-scrolls
+        </a>
+      </footer>
+    </article>
+<article class="project-card">
       <header class="project-head">
         <h3 class="project-name">s2-engine</h3>
         <span class="project-status">[publicado]</span>
