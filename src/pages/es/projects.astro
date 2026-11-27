@@ -15,39 +15,6 @@ const t = useTranslations('es');
 
     <article class="project-card">
       <header class="project-head">
-        <h3 class="project-name">floo</h3>
-        <span class="project-status">[alpha]</span>
-      </header>
-      <p class="project-tagline">Puertos fijos para servidores de desarrollo de agentes de código en paralelo.</p>
-
-      <div class="project-body">
-        <p>
-          Trabajo con varias instancias de Claude Code en paralelo, cada una con su
-          propio servidor de desarrollo. Cada agente elegía el "siguiente puerto libre"
-          por su cuenta, así que los puertos cambiaban constantemente: el servidor que
-          estaba en 3002 reiniciaba en 3000, y mi modelo mental, mis pestañas del
-          navegador y mis archivos .env quedaban desactualizados.
-        </p>
-        <p>
-          floo resuelve esto asociando (repositorio, servicio) a un puerto en un
-          registro SQLite local, de modo que el mismo servicio en el mismo repositorio
-          siempre vuelve al mismo número.
-        </p>
-        <p>
-          Elige Python o Node. Las dos CLIs comparten el mismo registro local.
-        </p>
-      </div>
-
-      <footer class="project-foot">
-        <span class="project-stack">Python · TypeScript · SQLite · CLI</span>
-        <a class="project-link" href="https://github.com/jamesthelivingplanet/floo" target="_blank" rel="noopener">
-          → github.com/jamesthelivingplanet/floo
-        </a>
-      </footer>
-    </article>
-
-    <article class="project-card">
-      <header class="project-head">
         <h3 class="project-name">Slipstream</h3>
         <span class="project-status">[proyecto de prueba]</span>
       </header>
@@ -117,6 +84,39 @@ const t = useTranslations('es');
         <span class="project-stack">Rust · llama.cpp · CLI</span>
         <a class="project-link" href="https://github.com/jamesthelivingplanet/s2-engine" target="_blank" rel="noopener">
           → github.com/jamesthelivingplanet/s2-engine
+        </a>
+      </footer>
+    </article>
+
+    <article class="project-card">
+      <header class="project-head">
+        <h3 class="project-name">floo</h3>
+        <span class="project-status">[alpha]</span>
+      </header>
+      <p class="project-tagline">Puertos fijos para servidores de desarrollo de agentes de código en paralelo.</p>
+
+      <div class="project-body">
+        <p>
+          Trabajo con varias instancias de Claude Code en paralelo, cada una con su
+          propio servidor de desarrollo. Cada agente elegía el "siguiente puerto libre"
+          por su cuenta, así que los puertos cambiaban constantemente: el servidor que
+          estaba en 3002 reiniciaba en 3000, y mi modelo mental, mis pestañas del
+          navegador y mis archivos .env quedaban desactualizados.
+        </p>
+        <p>
+          floo resuelve esto asociando (repositorio, servicio) a un puerto en un
+          registro SQLite local, de modo que el mismo servicio en el mismo repositorio
+          siempre vuelve al mismo número.
+        </p>
+        <p>
+          Elige Python o Node. Las dos CLIs comparten el mismo registro local.
+        </p>
+      </div>
+
+      <footer class="project-foot">
+        <span class="project-stack">Python · TypeScript · SQLite · CLI</span>
+        <a class="project-link" href="https://github.com/jamesthelivingplanet/floo" target="_blank" rel="noopener">
+          → github.com/jamesthelivingplanet/floo
         </a>
       </footer>
     </article>
