@@ -10,7 +10,7 @@ const t = useTranslations('es');
     <h2 class="section-label">
       <span class="glyph-arrow">▸</span>
       <span>{t('projects.label')}</span>
-      <span class="count">[05]</span>
+      <span class="count">[06]</span>
     </h2>
 
     <article class="project-card">
@@ -154,7 +154,40 @@ const t = useTranslations('es');
       </footer>
     </article>
 
-    <article class="project-card">
+        <article class="project-card">
+      <header class="project-head">
+        <h3 class="project-name">handymanjs</h3>
+        <span class="project-status">[publicado]</span>
+      </header>
+      <p class="project-tagline">Una CLI que genera archivos desde plantillas, en lugar de que yo los copie y renombre a mano.</p>
+
+      <div class="project-body">
+        <p>
+          Esta es pre-IA. La escribí cuando hacía mucho trabajo en React y cada
+          componente nuevo empezaba igual. Copiar un componente, renombrar el
+          archivo, renombrar el componente, el test, la hoja de estilos, el
+          import. La mitad de las veces se me pasaba uno.
+        </p>
+        <p>
+          Handyman hace esa parte por mí. Mis plantillas tienen un patrón,
+          __component__, en los nombres de archivo y en el código. Corro handyman
+          generate con el nombre que quiero, y crea los archivos con el patrón
+          reemplazado, en el caso que cada lugar necesita, PascalCase, kebab-case
+          o camelCase.
+        </p>
+        <p>
+          Está en npm. Sigue haciendo la única cosa para la que lo construí.
+        </p>
+      </div>
+
+      <footer class="project-foot">
+        <span class="project-stack">JavaScript · Node.js · CLI · npm</span>
+        <a class="project-link" href="https://github.com/jamesthelivingplanet/handymanjs" target="_blank" rel="noopener">
+          → github.com/jamesthelivingplanet/handymanjs
+        </a>
+      </footer>
+    </article>
+<article class="project-card">
       <header class="project-head">
         <h3 class="project-name">Christmas Gift Exchange</h3>
         <span class="project-status">[publicado]</span>

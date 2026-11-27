@@ -10,7 +10,7 @@ const t = useTranslations('en');
     <h2 class="section-label">
       <span class="glyph-arrow">▸</span>
       <span>{t('projects.label')}</span>
-      <span class="count">[05]</span>
+      <span class="count">[06]</span>
     </h2>
 
     <article class="project-card">
@@ -149,7 +149,40 @@ const t = useTranslations('en');
       </footer>
     </article>
 
-    <article class="project-card">
+        <article class="project-card">
+      <header class="project-head">
+        <h3 class="project-name">handymanjs</h3>
+        <span class="project-status">[released]</span>
+      </header>
+      <p class="project-tagline">A CLI that generates files from templates, instead of me copying and renaming them by hand.</p>
+
+      <div class="project-body">
+        <p>
+          This is a pre-AI one. I wrote it when I was doing a lot of React work
+          and every new component started the same way. Copy a component, rename
+          the file, rename the component, the test, the stylesheet, the import.
+          Half the time I missed one.
+        </p>
+        <p>
+          Handyman does that part for me. My templates have a pattern,
+          __component__, in the file names and in the code. I run handyman
+          generate with the name I want, and it creates the files with the
+          pattern replaced, in the case each place needs, PascalCase, kebab-case,
+          or camelCase.
+        </p>
+        <p>
+          It is on npm. It still does the one thing I built it to do.
+        </p>
+      </div>
+
+      <footer class="project-foot">
+        <span class="project-stack">JavaScript · Node.js · CLI · npm</span>
+        <a class="project-link" href="https://github.com/jamesthelivingplanet/handymanjs" target="_blank" rel="noopener">
+          → github.com/jamesthelivingplanet/handymanjs
+        </a>
+      </footer>
+    </article>
+<article class="project-card">
       <header class="project-head">
         <h3 class="project-name">Christmas Gift Exchange</h3>
         <span class="project-status">[released]</span>
