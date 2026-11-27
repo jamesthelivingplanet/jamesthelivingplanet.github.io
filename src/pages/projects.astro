@@ -10,7 +10,7 @@ const t = useTranslations('en');
     <h2 class="section-label">
       <span class="glyph-arrow">▸</span>
       <span>{t('projects.label')}</span>
-      <span class="count">[02]</span>
+      <span class="count">[03]</span>
     </h2>
 
     <article class="project-card">
@@ -88,6 +88,32 @@ const t = useTranslations('en');
         <span class="project-stack">TypeScript · Electron · Svelte · SQLite</span>
         <a class="project-link" href="https://github.com/jamesthelivingplanet/slipstream" target="_blank" rel="noopener">
           → github.com/jamesthelivingplanet/slipstream
+        </a>
+      </footer>
+    </article>
+
+    <article class="project-card">
+      <header class="project-head">
+        <h3 class="project-name">s2-engine</h3>
+        <span class="project-status">[released]</span>
+      </header>
+      <p class="project-tagline">A small Rust utility for switching between local models.</p>
+
+      <div class="project-body">
+        <p>
+          I run local models on my own machine, for local LLM coding and for
+          Hermes.
+        </p>
+        <p>
+          s2-engine keeps a profile for each model. I run s2 start with a name,
+          and it stops whatever is running and starts that one.
+        </p>
+      </div>
+
+      <footer class="project-foot">
+        <span class="project-stack">Rust · llama.cpp · CLI</span>
+        <a class="project-link" href="https://github.com/jamesthelivingplanet/s2-engine" target="_blank" rel="noopener">
+          → github.com/jamesthelivingplanet/s2-engine
         </a>
       </footer>
     </article>
