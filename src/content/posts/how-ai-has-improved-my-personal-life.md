@@ -90,3 +90,13 @@ I think it's a mix of it. It depends on what I ask you to do, plus what you are 
 For 24, definitely coding. I can still read code, and if I wanted to I can write it as well, but it's just more time consuming.
 
 For 20, the idea is that I do this with enough repetition that it just becomes the habit. It becomes automatic.
+
+19, I guess you are right. If I do lose access to you, that would be rented organization, but I already built the system in a way where even if you're not here it works. I mean, the server still works as expected, where I can still mark the tasks off by hand. It's a little bit more work, but I think I can still do it. And even then, the idea was just to build the habits. Even though I am marking these tasks off, I do it manually or I do it like this because I want to build the habit over time. So maybe it's not that rented. It's just a way to start building from a way like that.
+
+Regarding 25, nothing much at all. It's just mostly me doing something. I do want to push my wife towards using you a bit more so we can share the systems, but maybe there's a way to connect it to her ChatGPT ones. But honestly, I'm not too sure how to integrate them in a way where it makes things easier yet. I haven't figured that part out.
+
+Regarding 26, what would annoy me a lot is if you were constantly nagging me, or if you made a lot of mistakes. For example, if I made a purchase and then you said you were going to purchase something and you purchased the wrong thing. Then that would definitely make me go off of it and try something else. 100%.
+
+Regarding 27, I think my ability is shifting elsewhere. Previously, I was just a front end developer. Previously I would have just focused on my components and my Redux stores and reducers and stuff like that. Now my thinking is at a higher level, where I'm like, well, I need a database and server with this kind of proxy that links to a UI that does this, or links via an MCP that does that instead. And so it's systems thinking now, versus just a sectioned piece of where I'm building stuff.
+
+Regarding 28, the warning would be, these are all non deterministic systems. My experience may differ 100% from yours, just because I don't know how yours would act. I can only talk about what my experiences were.
